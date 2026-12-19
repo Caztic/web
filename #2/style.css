@@ -1,0 +1,78 @@
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f9;
+      color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    /* Main card container */
+    .profile-card {
+      background-color: #ffffff;
+      max-width: 400px;
+      width: 100%;
+      padding: 35px 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    /* Circular profile picture */
+    .profile-pic {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #4a90e2;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 6px;
+      color: #222;
+    }
+
+    .college {
+      font-size: 15px;
+      color: #666;
+      margin-bottom: 24px;
+    }
+
+    /* Skills section */
+    .skills-section {
+      border-top: 1px solid #eee;
+      padding-top: 20px;
+    }
+
+    .skills-section h2 {
+      font-size: 18px;
+      margin-bottom: 14px;
+      color: #444;
+    }
+
+    .skills-list {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .skills-list li {
+      background-color: #e8f1fb;
+      color: #2b6cb0;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: bold;
+    }
